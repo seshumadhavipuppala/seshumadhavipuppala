@@ -1,16 +1,27 @@
-## Hi there 👋
+## About Me
 
-<!--
-**seshumadhavipuppala/seshumadhavipuppala** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+Senior Software Engineer @ Microsoft  
+Focused on Filesystems, Storage and Security  
 
-Here are some ideas to get you started:
+## Interests
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+- Filesystem internals (NTFS, storage systems)
+- Filesystem security and encryption
+- Low-level systems debugging and reliability
+
+## Open Source Work
+
+- Contributing to NTFS-related projects
+  - ntfs-3g
+  - ntfstool
+
+## Prior Contributions
+
+- Linux Kernel (LKML)
+  - Contributed to storage and crypto (hardware wrapped key support)
+  - Experience with filesystem encryption and block layer integration
+
+## Current Focus
+
+- Exploring filesystem internals and storage system behavior
+- Strengthening expertise in filesystem security and reliability
